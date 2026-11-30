@@ -50,7 +50,7 @@ Tested, first-hand write-ups from the [blog](https://obelisk.club/blog):
 | [Netmask](https://obelisk.club/netmask) | iOS | VLSM planner, IPv6, offline |
 | [SeoSnap](https://obelisk.club/seosnap) | iOS | Instant On-Device SEO Audit |
 | [Subnetic](https://obelisk.club/subnetic) | iOS | See the bits as you subnet |
-| [Tablecast](https://obelisk.club/tablecast) | iOS | Batch convert, fully offline |
+| [Tablecast](https://obelisk.club/tablecast) | iOS | Get JSON, PDF & real XLSX |
 | [TextRift](https://obelisk.club/textrift) | iOS | Fast, private text diff |
 | [Urlescent](https://obelisk.club/urlescent) | iOS | Encode, decode & inspect URLs |
 | [UUID Forge](https://obelisk.club/uuid-forge) | iOS | Copy, batch & format offline |
@@ -66,8 +66,8 @@ Tested, first-hand write-ups from the [blog](https://obelisk.club/blog):
 
 | App | Platform | What it does |
 |---|---|---|
-| [Amortiq](https://obelisk.club/amortiq) | iOS | Mortgage & Loan Calculator |
-| [Dimework](https://obelisk.club/dimework) | macOS | Zero-based budgeting, offline |
+| [Amortiq](https://obelisk.club/amortiq) | iOS | Total cost updates as you type |
+| [Dimework](https://obelisk.club/dimework) | macOS | Step back through the calendar |
 | [Enverra](https://obelisk.club/enverra) | macOS | Six-month outflow trend chart |
 | [LoanClarity](https://obelisk.club/loanclarity) | iOS | Save each offer, then compare |
 | [TipBeam](https://obelisk.club/tipbeam) | iOS | Split bills from your widget |
@@ -96,11 +96,11 @@ Tested, first-hand write-ups from the [blog](https://obelisk.club/blog):
 | [Chrovis](https://obelisk.club/chrovis) | iOS | Pick, explore, copy — offline |
 | [Contrasta](https://obelisk.club/contrasta) | iOS | WCAG & APCA, fully offline |
 | [Hexnut](https://obelisk.club/hexnut) | iOS | Typed hex, WCAG verdict on tap |
-| [Palettine](https://obelisk.club/palettine) | iOS | Harmony rules and 9 shades |
-| [Palettro](https://obelisk.club/palettro) | iOS | Dial a hue, export the code |
+| [Palettine](https://obelisk.club/palettine) | iOS | Nine-step ramp, 50 to 800 |
+| [Palettro](https://obelisk.club/palettro) | iOS | Three sliders steer the scheme |
 | [ShotKit](https://obelisk.club/shotkit) | iOS | Beautify, annotate & stitch |
 | [SnapPro](https://obelisk.club/snappro) | macOS | Pro capture, record & OCR |
-| [TintKit](https://obelisk.club/tintkit) | iOS | Sample photos into palettes |
+| [TintKit](https://obelisk.club/tintkit) | iOS | Drag a crosshair over photos |
 
 ### Health & Fitness
 
@@ -142,14 +142,14 @@ Tested, first-hand write-ups from the [blog](https://obelisk.club/blog):
 | [Chronoburn](https://obelisk.club/chronoburn) | iOS | Burn a countdown into footage |
 | [IDKit](https://obelisk.club/idkit) | iOS | Passport, Visa, Resume, Print |
 | [Isolux](https://obelisk.club/isolux) | iOS | Pop one color, grey the rest |
-| [Looply](https://obelisk.club/looply) | iOS | Live Photos to GIF & MP4 loops |
+| [Looply](https://obelisk.club/looply) | iOS | Feature-matched seamless loops |
 | [LoopSnap Motion Lab](https://obelisk.club/loopsnap-motion-lab) | iOS | Each recipient pins the format |
 | [Lumio](https://obelisk.club/lumio) | iOS | Quick everyday camera |
 | [Luxmo](https://obelisk.club/luxmo) | iOS | Light meter for photographers |
 | [Peekmeta](https://obelisk.club/peekmeta) | iOS | Read & export photo EXIF data |
 | [PhotoBridge](https://obelisk.club/photobridge) | iOS | Private photo backup & restore |
 | [PixScrub](https://obelisk.club/pixscrub) | iOS | See the EXIF, then wipe it |
-| [QuickPix](https://obelisk.club/quickpix) | macOS | Shrink images, keep quality |
+| [QuickPix](https://obelisk.club/quickpix) | macOS | Runs Apple's own sips engine |
 | [QuickVid](https://obelisk.club/quickvid) | macOS | Three modes, HEVC or H.264 |
 | [ReframeKit](https://obelisk.club/reframekit) | iOS | Rotate, pad, fit any screen |
 | [Sixframe](https://obelisk.club/sixframe) | iOS | Faces & saliency, six ratios |
@@ -196,7 +196,7 @@ Tested, first-hand write-ups from the [blog](https://obelisk.club/blog):
 | [Epochly](https://obelisk.club/epochly) | iOS | Every timezone, every format |
 | [Fastura](https://obelisk.club/fastura) | iOS | Precision Fasting Timer |
 | [Filewise](https://obelisk.club/filewise) | macOS | Change format, icons & PDF |
-| [Fillframe](https://obelisk.club/fillframe) | iOS | Keep the whole frame, no crop |
+| [Fillframe](https://obelisk.club/fillframe) | iOS | Blur, mirror & gradient fills |
 | [Frameloom](https://obelisk.club/frameloom) | iOS | Separate framing per platform |
 | [Gladbox](https://obelisk.club/gladbox) | iOS | Instant Gratitude Capture |
 | [Glance Away](https://obelisk.club/glance-away) | iOS | Screen Break Timer & Rest |
