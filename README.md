@@ -147,7 +147,7 @@ Tested, first-hand write-ups from the [blog](https://obelisk.club/blog):
 | [Lumio](https://obelisk.club/lumio) | iOS | Quick everyday camera |
 | [Luxmo](https://obelisk.club/luxmo) | iOS | Light meter for photographers |
 | [Peekmeta](https://obelisk.club/peekmeta) | iOS | Read & export photo EXIF data |
-| [PhotoBridge](https://obelisk.club/photobridge) | iOS | Private photo backup & restore |
+| [PhotoBridge](https://obelisk.club/photobridge) | iOS | Private Photos & File Restore |
 | [PixScrub](https://obelisk.club/pixscrub) | iOS | See the EXIF, then wipe it |
 | [QuickPix](https://obelisk.club/quickpix) | macOS | Runs Apple's own sips engine |
 | [QuickVid](https://obelisk.club/quickvid) | macOS | Three modes, HEVC or H.264 |
